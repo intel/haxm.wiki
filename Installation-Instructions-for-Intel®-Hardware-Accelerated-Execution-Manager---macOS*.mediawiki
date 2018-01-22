@@ -51,3 +51,87 @@ Intel HAXM requires the Android* SDK to be installed (version 17 or higher). For
 Intel HAXM is now installed and ready to use.
 
 To verify that Intel HAXM is running, open a terminal window and execute the following command:<pre class="code-simple">kextstat | grep intel</pre>If Intel HAXM is operating correctly, the command will show a status message indicating that the kernel extension named "<code>com.intel.kext.intelhaxm</code>" is loaded.
+
+To stop or start Intel HAXM, use the following commands:
+
+Stop:<pre class="code-simple">sudo kextunload –b com.intel.kext.intelhaxm
+</pre><span>Start:</span><pre class="code-simple">sudo kextload –b com.intel.kext.intelhaxm</pre>
+
+== Installing Intel® HAXM on macOS* via Android Studio ==
+# Download the Android Studio installer package from <a href="http://developer.android.com/sdk/index.html" target="_blank" rel="nofollow">http://developer.android.com/sdk/index.html</a>.
+# Run the Android Studio .dmg file.<br><img alt="" src="https://raw.githubusercontent.com/wiki/intel/haxm/InstallationInstructionsMac_files/andriod-studio-fig-1.png"></img>
+# In the installer drag and drop Android Studio icon over the Applications folder (Android Studio.app is copied to Applications folder).
+# Open Finder and go to Applications.<br><img alt="" src="https://raw.githubusercontent.com/wiki/intel/haxm/InstallationInstructionsMac_files/andriod-studio-fig-2.png"></img>
+# Double click on Android Studio and confirm opening it.
+# Select “I do not have a previous version of Studio” and click OK.<br><img alt="" src="https://raw.githubusercontent.com/wiki/intel/haxm/InstallationInstructionsMac_files/andriod-studio-fig-3.png"></img><br><img alt="" src="https://raw.githubusercontent.com/wiki/intel/haxm/InstallationInstructionsMac_files/andriod-studio-fig-4.png"></img><br><img alt="" src="https://raw.githubusercontent.com/wiki/intel/haxm/InstallationInstructionsMac_files/andriod-studio-fig-5.png"></img>
+# Select Custom and click Next.
+# If HAXM has not been downloaded via SDK Manager at the time of the install it will be downloaded (see image below) and then installed.<br><img alt="" src="https://raw.githubusercontent.com/wiki/intel/haxm/InstallationInstructionsMac_files/andriod-studio-fig-6.png"></img>
+# If HAXM has been previously downloaded via SDK Manager at the time of the install (see image bellow) it will just be installed.<br><img alt="" src="https://raw.githubusercontent.com/wiki/intel/haxm/InstallationInstructionsMac_files/andriod-studio-fig-7.png"></img>
+# Select the amount of RAM available for HAXM.<br><img alt="" src="https://raw.githubusercontent.com/wiki/intel/haxm/InstallationInstructionsMac_files/andriod-studio-fig-8.png"></img> <em>Note: This setting is obsolete since Intel HAXM 6.2.0.</em>
+# Click Next and then Finish. The required components will be downloaded / updated / installed.
+# After the install is finished a report is displayed. Intel HAXM is now installed and ready to use.
+To verify that Intel HAXM is running, open a terminal window and execute the following command:<pre class="code-simple">kextstat | grep intel</pre>If Intel HAXM is operating correctly, the command will show a status message indicating that the kernel extension named "<code>com.intel.kext.intelhaxm</code>" is loaded.
+
+To stop or start Intel HAXM, use the following commands:
+
+Stop:<pre class="code-simple">sudo kextunload –b com.intel.kext.intelhaxm</pre>Start:<pre class="code-simple">sudo kextload –b com.intel.kext.intelhaxm</pre>
+
+== Removing Intel® HAXM ==
+<strong>Warning: Close all instances of the Android* emulator before removing Intel HAXM. Intel HAXM cannot be removed while in use.</strong>
+
+To uninstall Intel HAXM, open a terminal window and execute this command:<pre class="code-simple">sudo /Library/Extensions/intelhaxm.kext/Contents/Resources/uninstall.sh
+</pre>You will be prompted for your current user password. Follow the uninstaller prompts to remove Intel HAXM.
+
+<strong>Important</strong>: Removing Intel HAXM will disable acceleration for Android* emulator. Existing x86 and x86_64 Android* Virtual Devices may no longer boot.
+
+Installing Intel HAXM again will re-enable Android* emulator acceleration.
+
+== Using Intel® HAXM ==
+Intel HAXM requires an Android* x86 or x86_64 system image provided by Intel. These images can be downloaded through the Android* SDK manager or manually from the Intel Developer Zone website.
+
+Intel x86 and x86_64 Android* emulator images will automatically be executed using the "emulator" binary, provided with the Android* SDK. If Intel HAXM is installed and working, emulation will be accelerated by Intel HAXM (using Intel Virtualization Technology).
+
+== Troubleshooting ==
+<strong>Intel Execute Disable (XD) Bit capability error</strong>
+	When installing Intel HAXM, you may encounter an error regarding Intel XD support.
+	This error message can be triggered by the following conditions:
+* Intel XD is not supported by your computer’s processor
+* Intel XD is not enabled
+<strong>Intel XD is not supported</strong>
+	Intel HAXM requires an Intel processor with Execute Disable (XD) Bit functionality and cannot be used on systems lacking this hardware feature. To determine the capabilities of your Intel processor, visit&nbsp;<a href="http://ark.intel.com/" target="_blank">http://ark.intel.com/</a>.
+
+<strong>Intel XD is not enabled</strong>
+<em>Note: Apple* computers have Intel XD permanently enabled if supported by the processor.</em>
+	If you receive an error message indicating that Intel XD is not enabled, your computer does not meet the minimum system requirements to use Intel HAXM. To determine the capabilities of your Intel processor, visit <a href="http://ark.intel.com/" target="_blank">http://ark.intel.com/</a>.
+
+<strong>Intel® Virtualization Technology (VT-x) capability</strong>
+
+When installing Intel HAXM, you may encounter an error regarding Intel VT-x support.
+
+This error message can be triggered by the following conditions:
+* Intel VT-x is not supported by your computer’s processor
+* Intel VT-x is not enabled
+<strong>Intel VT-x is not supported</strong>
+	Intel HAXM requires an Intel processor with Intel VT-x functionality and cannot be used on systems lacking this hardware feature. To determine the capabilities of your Intel® processor, visit <a href="http://ark.intel.com/" target="_blank">http://ark.intel.com/</a>.
+
+<strong>Intel VT-x not enabled</strong>
+<em>Note: Apple* computers have Intel VT-x permanently enabled if supported by the processor.</em>
+	If you receive an error message indicating that Intel VT is not enabled, your computer does not meet the minimum system requirements to use Intel HAXM. To determine the capabilities of your Intel processor, visit<a href="http://ark.intel.com/" target="_blank"> http://ark.intel.com/</a>.
+
+<strong>Allowing HAXM to run on macOS High Sierra (10.13)</strong>
+* When you install HAXM for the first time on macOS High Sierra, you will get a warning as shown in the screenshot below.<img alt="" src="https://raw.githubusercontent.com/wiki/intel/haxm/InstallationInstructionsMac_files/SecurityWarning.png"></img> 
+This is because macOS High Sierra by default blocks all third-party kernel extensions (KEXTs). Note that if you installed HAXM on a previous release of macOS before upgrading your system to High Sierra, you will not get this warning, and HAXM will work properly as before.  
+If you do see the above warning, please go to System Preferences &#x3E; Security &#x26; Privacy &#x3E; General, and manually unblock HAXM by clicking on Allow for “Intel Corporation Apps” as shown in the screenshot below.  <img alt="" src="https://raw.githubusercontent.com/wiki/intel/haxm/InstallationInstructionsMac_files/SecuritySetting.png">
+* The Allow option in Security &#x26; Privacy will be available only for 30 minutes after the “System Extension Blocked” warning is shown. If the option is already gone, you can bring it back by manually reloading the HAXM KEXT (e.g. uninstalling and then reinstalling HAXM).
+
+== Tips and Tricks ==
+Below are some recommendations to get the best experience out of the Android* emulator using the Intel HAXM driver.
+* Enable the GPU acceleration in the AVD Manager for your image. The Intel HAXM driver executes most CPU instructions natively through Intel Virtualization Technology in the processor and the GPU acceleration offloads the OpenGL* calls to the host GPU.
+* Make sure the "ANDROID_SDK_ROOT" environment variable is set correctly. The &#x3C;sdk install location&#x3E; below typically refers to "/Users/&#x3C;your username&#x3E;/Library/Android/sdk"
+** export ANDROID_SDK_ROOT=&#x3C;sdk install location&#x3E;
+* To automatically run this command whenever a new terminal is started, you can add this command to your ~/.bash_profile script.
+* Launch the emulator from the command line to get more verbose output. Use the following command:
+** ${ANDROID_SDK_ROOT}/tools/emulator -avd &#x3C;avd_name&#x3E; -verbose -show-kernel
+* Android Emulator will fail to launch if the guest RAM size (specified with the -m option for QEMU or -memory for Android Emulator) exceeds 4095MB.
+* More command line options for booting the emulator can be found at&nbsp;<a href="https://developer.android.com/studio/run/emulator-commandline.html" target="_blank" rel="nofollow">Android* developer website</a>.
+&nbsp;
