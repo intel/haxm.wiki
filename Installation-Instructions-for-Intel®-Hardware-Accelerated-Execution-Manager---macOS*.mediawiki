@@ -33,26 +33,21 @@ Intel HAXM requires the Android* SDK to be installed (version 17 or higher). For
 # Extract the installer and follow installation instructions for your platform.
 <strong>Downloading through Android* SDK Manager</strong>
 # Start the Android* SDK Manager.
-# Under Extras, check the box next to Intel x86 Emulator Accelerator (HAXM). 		<img alt="Android* SDK Manager for Mac" src="https://raw.githubusercontent.com/wiki/intel/haxm/InstallationInstructionsMac_files/haxm-mac-android-sdk-manger.png" title="Android* SDK Manager for Mac">
+# Under Extras, check the box next to Intel x86 Emulator Accelerator (HAXM). 		<img alt="Android* SDK Manager for Mac" src="https://raw.githubusercontent.com/wiki/intel/haxm/InstallationInstructionsMac_files/haxm-mac-android-sdk-manger.png" title="Android* SDK Manager for Mac"></img>
 # Click the "Install package…" button.
 # Review the Intel Corporation license agreement. If you accept the terms, select Accept and click Install.
 # The SDK Manager will download the installer to the "extras" directory, under the main SDK directory. Even though the SDK manager says "Installed" it actually means that the Intel HAXM executable was downloaded. <strong>You will still need to run the installer</strong> from the "extras" directory to finish installation.
-# Run the installer inside the <sdk install location> /extras/intel/Hardware_Accelerated_Execution_Manager/ directory and follow the installation instructions for your platform.
+# Run the installer inside the &#x3C;sdk install location&#x3E; /extras/intel/Hardware_Accelerated_Execution_Manager/ directory and follow the installation instructions for your platform.
 
 == Installing standalone Intel® HAXM on macOS* ==
 <strong>Warning: Intel® Hardware Accelerated Execution Manager (Intel® HAXM) installation will fail if your system does not meet the system requirements, including support for Intel® processor features, such as Intel® Virtualization Technology (Intel® VT).</strong>
 # Download the installer package from <a href="https://software.intel.com/en-us/android" rel="nofollow">http://software.intel.com/en-us/android</a> or using the SDK Manager.
 # Open the DMG file, then run the installer contained inside.
-# If an older version Intel HAXM is already installed, you will see a notification dialog:<br><br><img alt="" height="440" src="https://raw.githubusercontent.com/wiki/intel/haxm/InstallationInstructionsMac_files/ss-mac-1-a.png" width="712"> Click "OK" to dismiss the dialog. Then you can either exit the installer, to keep your current version of Intel HAXM, or continue with installation and upgrade Intel HAXM.
-# You will see a welcome screen:<br><img alt="" height="441" src="https://raw.githubusercontent.com/wiki/intel/haxm/InstallationInstructionsMac_files/ss-mac-2-a.png" width="711">
+# If an older version Intel HAXM is already installed, you will see a notification dialog:<br><br><img alt="" height="440" src="https://raw.githubusercontent.com/wiki/intel/haxm/InstallationInstructionsMac_files/ss-mac-1-a.png" width="711"></img> Click "OK" to dismiss the dialog. Then you can either exit the installer, to keep your current version of Intel HAXM, or continue with installation and upgrade Intel HAXM.
+# You will see a welcome screen:<br><img alt="" height="441" src="https://raw.githubusercontent.com/wiki/intel/haxm/InstallationInstructionsMac_files/ss-mac-2-a.png" width="711"></img>
 # Click "Continue"
 # Select the drive where Intel HAXM will be installed, then click Continue.
-# Once Intel HAXM is installed, click Close to exit the installer.<br><img alt="" height="441" src="https://raw.githubusercontent.com/wiki/intel/haxm/InstallationInstructionsMac_files/ss-mac-3-a.png" width="711">
+# Once Intel HAXM is installed, click Close to exit the installer.<br><img alt="" height="441" src="https://raw.githubusercontent.com/wiki/intel/haxm/InstallationInstructionsMac_files/ss-mac-3-a.png" width="711"></img>
 Intel HAXM is now installed and ready to use.
 
 To verify that Intel HAXM is running, open a terminal window and execute the following command:<pre class="code-simple">kextstat | grep intel</pre>If Intel HAXM is operating correctly, the command will show a status message indicating that the kernel extension named "<code>com.intel.kext.intelhaxm</code>" is loaded.
-
-To stop or start Intel HAXM, use the following commands:
-
-Stop:<pre class="code-simple">sudo kextunload –b com.intel.kext.intelhaxm
-</pre><span>Start:</span><pre class="code-simple">sudo kextload –b com.intel.kext.intelhaxm</pre>
