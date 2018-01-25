@@ -1,0 +1,145 @@
+== Introduction ==
+This document will guide you through installing the Intel Hardware Accelerated Execution Manager (Intel HAXM), a hardware-assisted virtualization engine (hypervisor) that uses Intel Virtualization Technology (Intel VT) to speed up Android development.
+
+== Prerequisites ==
+Intel HAXM requires the Android SDK to be installed (version 17 or higher). For more information, refer to the Android developer website (<a href="https://developer.android.com/studio/index.html" target="_blank" rel="nofollow">https://developer.android.com/studio/index.html</a>).
+
+== System Requirements ==
+<strong>Hardware Requirements:</strong>
+* Intel processor with support for Intel VT-x, Intel EM64T (Intel 64), and Execute Disable (XD) Bit functionality
+* At least 4 GB of available RAM, 8 GB recommended
+<strong>Supported Operating Systems:</strong>
+* Microsoft Windows 10 (32/64-bit)
+* Microsoft Windows 8 and 8.1 (32/64-bit)
+* Microsoft Windows 7 (32/64-bit)
+<em><strong>Important</strong></em>:&nbsp;<em>Intel HAXM cannot be used on systems without an Intel processor, or with an Intel processor that lacks the hardware features described in the "Hardware Requirements" section above.</em>
+<em>To determine the capabilities of your Intel processor, visit</em>&nbsp;<a href="http://ark.intel.com/" target="_blank"><em>http://ark.intel.com</em></a>.
+
+<em>Additionally, Intel HAXM can be used only with Android x86 and x86_64 emulator images provided by Intel.</em>
+<em>Intel HAXM cannot be used with ARM Android emulator images or non-Intel x86 or x86_64 Android emulator images.</em>
+
+== Downloading Intel HAXM ==
+<strong>Overview</strong><br>
+	Intel HAXM can be installed either through the Android SDK Manager (recommended), or manually, by downloading the installer from Intel’s website.
+<br><strong>Note:</strong> <br>
+Intel HAXM does not currently check for updates automatically. To get the latest version, download the Intel HAXM package using the Android SDK Manager (recommended) or from <a href="https://software.intel.com/en-us/android" rel="nofollow">the Intel Developer Zone Android developer site</a>.
+
+<strong>Downloading Manually</strong>
+# Go to <a href="https://software.intel.com/en-us/android" rel="nofollow">http://software.intel.com/en-us/android</a>.
+# Choose the Intel HAXM installer package for your platform.
+# Extract the installer and follow installation instructions for your platform.
+<strong>Downloading through Android SDK Manager</strong>
+# Start the Android SDK Manager.
+# Under Extras, check the box next to "Intel x86 Emulator Accelerator (HAXM)."<br><br><img src="https://raw.githubusercontent.com/wiki/intel/haxm/InstallationInstructionsWindows_files/install-haxm-win-image-01-android-sdk-manager.png"></img><br> 		If there is no such option, manually add <a href="https://dl.google.com/android/repository/extras/intel/addon2-1.xml" target="_blank" rel="nofollow">https://dl.google.com/android/repository/extras/intel/addon2-1.xml</a> to the SDK Manager’s list of add-on sites via Tools &#x3E; Manage Add-on Sites… &#x3E; User Defined Sites &#x3E; 		New…<br><img alt="" src="https://raw.githubusercontent.com/wiki/intel/haxm/InstallationInstructionsWindows_files/install-haxm-win-image-01-android-sdk-manager-addons.png"></img>
+# Click the "Install package…" button.
+# Review the Intel Corporation license agreement. If you accept the terms, select Accept and click Install.
+# The SDK Manager will download the installer to the "extras" directory, under the main SDK directory. Even though the SDK manager says "Installed" it actually means that the Intel HAXM executable was downloaded. <strong>You will still need to run the installer</strong> from the "extras" directory to get it installed.
+# Run the installer inside the &#x3C;sdk install location&#x3E;/extras/intel/Hardware_Accelerated_Execution_Manager/ directory and follow the installation instructions for your platform.
+
+== Installing Standalone Intel HAXM on Windows ==
+<strong>Warning: Intel HAXM installation will fail if your system does not meet the system requirements, including support for Intel processor features, such as Intel Virtualization Technology (Intel VT).</strong>
+# Download the installer package from <a href="https://software.intel.com/en-us/android" rel="nofollow">http://software.intel.com/en-us/android</a> or using the SDK manager.
+# Run the installer (and accept the UAC prompt, if applicable).<br> 		If an older version Intel HAXM is already installed, you will see a notification dialog:<img src="https://raw.githubusercontent.com/wiki/intel/haxm/InstallationInstructionsWindows_files/install-haxm-win-image-02a-install-dialog-box.png"></img> 		Click "Yes" to upgrade Intel HAXM, or click "No" to exit the installation and keep the currently installed version of Intel HAXM. 		&nbsp;
+# You will see a setup wizard screen:<br><br><img src="https://raw.githubusercontent.com/wiki/intel/haxm/InstallationInstructionsWindows_files/install-haxm-win-image-03a-install-welcome-screen.png"></img><br> Click "Install"  <br><em>Note: You can access the documentation by clicking Intel HAXM Documentation</em><br>
+# When the Intel HAXM installation is finished, you will see the completion screen:<br><br><img src="https://raw.githubusercontent.com/wiki/intel/haxm/InstallationInstructionsWindows_files/install-haxm-win-image-04-install-wizard-screen.png"></img> Click "Finish" to exit the installer.  Intel HAXM is now installed and ready to use.
+To verify that Intel HAXM is running, open a Command Prompt window <strong>with administrator privileges</strong> (Run as Administrator) and execute the following command:
+
+<code>sc query intelhaxm</code>
+
+If Intel HAXM is working, the command will show a status message indicating that the state is: "4 RUNNING".
+
+To stop or start Intel HAXM, use these commands:
+
+Stop:
+
+<code>sc stop intelhaxm</code>
+
+Start:
+
+<code>sc start intelhaxm</code>
+
+== Installing Intel HAXM on Windows via Android Studio ==
+# Download the Android Studio installer package from <a href="http://developer.android.com/sdk/index.html" target="_blank" rel="nofollow">http://developer.android.com/sdk/index.html</a>
+# Run the Android Studio installer<br><br><img src="https://raw.githubusercontent.com/wiki/intel/haxm/InstallationInstructionsWindows_files/install-haxm-win-image-06-android-studio-install.png"></img>
+# Select Performance (Intel HAXM) and click Next<br><br><img src="https://raw.githubusercontent.com/wiki/intel/haxm/InstallationInstructionsWindows_files/install-haxm-win-image-07-android-studio-choose.png"></img>
+# Accept the Android SDK License Agreement and the Intel HAXM License Agreement<br><br><img src="https://raw.githubusercontent.com/wiki/intel/haxm/InstallationInstructionsWindows_files/install-haxm-win-image-08-android-studio-license.png"></img>
+# Select the install location for Android Studio and Android SDK (if you do not have it already on your system).
+# Configure the amount of RAM available for Intel HAXM<br><br><img src="https://raw.githubusercontent.com/wiki/intel/haxm/InstallationInstructionsWindows_files/install-haxm-win-image-09-android-studio-configure.png"></img><br><em>Note: This setting is obsolete since Intel HAXM 6.2.0.</em>
+# Click Next and then Install. Wait until the installation has finished. Intel HAXM is now installed and ready to use.
+To verify that Intel HAXM is running, open a Command Prompt window&nbsp;<strong>with administrator privileges </strong>(Run as Administrator) and execute the following command:
+
+<code>sc query intelhaxm</code>
+
+If Intel HAXM is working, the command will show a status message indicating that the state is: "4 RUNNING".
+
+To stop or start Intel HAXM, use these commands:
+
+Stop:
+
+<code>sc stop intelhaxm</code>
+
+Start:
+
+<code>sc start intelhaxm</code>
+
+== Removing Intel HAXM ==
+<strong>Warning: Close all instances of the Android x86 emulator before removing Intel HAXM. Intel HAXM cannot be removed while in use.</strong>
+
+To uninstall Intel HAXM, run the installer again or use the Control Panel.
+
+<strong>Important</strong>: Removing Intel HAXM will disable acceleration of all Intel x86 Android emulators. Existing x86 Android Virtual Devices will not boot.
+
+Installing Intel HAXM again will re-enable Android emulator acceleration.
+
+== Using Intel HAXM ==
+Intel HAXM requires an Android x86 system image provided by Intel. These images can be downloaded through the Android SDK manager or manually from the Intel Developer Zone website.
+
+Intel x86 Android emulator images will automatically be executed using the "emulator-x86" binary, provided with the Android SDK. If Intel HAXM is installed and working, emulation will be accelerated by Intel HAXM (using Intel Virtualization Technology).
+
+== Troubleshooting ==
+<strong>Execute Disable Bit capability error</strong>
+
+When installing Intel HAXM, you may encounter an error regarding Execute Disable Bit support.
+	This error message can be triggered by the following conditions:
+* Execute Disable Bit is not supported by your computer’s processor.
+* Execute Disable Bit is not enabled.
+<strong>Execute Disable Bit is not supported</strong><strong></strong>
+
+	Intel HAXM requires an Intel processor with Execute Disable Bit functionality and cannot be used on systems lacking this hardware feature. To determine the capabilities of your Intel processor, visit <a href="http://ark.intel.com/" target="_blank">http://ark.intel.com</a>.
+
+<strong>Execute Disable Bit is not enabled</strong>
+
+	In some cases, Execute Disable Bit may be disabled in the system BIOS and must be enabled within the BIOS setup utility. To access the BIOS setup utility, a setup key must be pressed during the computer’s boot sequence. This key is dependent on which BIOS is used but it is typically the F2, Delete, or Esc key. Within the BIOS setup utility, Execute Disable Bit may be identified by the terms "XD", "Execute Disable", "No Execute", or "Hardware DEP", depending on the BIOS used.
+
+	Windows hosts may need to enable DEP (Data Execution Prevention) in addition to Execute Disable Bit, as described in this Microsoft KB article: <a href="http://support.microsoft.com/kb/875352" target="_blank" rel="nofollow">http://support.microsoft.com/kb/875352. </a>
+
+	For specific information on entering BIOS setup and enabling Execute Disable Bit, please contact your hardware manufacturer.
+
+<strong>Intel Virtualization Technology (Intel VT-x) capability</strong>
+
+When installing Intel HAXM, you may encounter an error regarding Intel VT-x support.
+	This error message can be triggered by the following conditions:
+* Intel VT-x is not supported by your computer’s processor
+* Intel VT-x is not enabled
+<strong>Intel VT-x is not supported</strong>
+
+Intel HAXM requires an Intel processor with Intel VT-x functionality and cannot be used on systems lacking this hardware feature. To determine the capabilities of your Intel processor, visit? <a href="http://ark.intel.com/" target="_blank">http://ark.intel.com</a>.
+
+<strong>Intel VT-x not enabled</strong>
+
+In some cases, Intel VT-x may be disabled in the system BIOS and must be enabled within the BIOS setup utility. To access the BIOS setup utility, a key must be pressed during the computer’s boot sequence. This key is dependent on which BIOS is used but it is typically the F2, Delete, or Esc key. Within the BIOS setup utility, Intel VT may be identified by the terms "VT", "Virtualization Technology", or "VT-d." Make sure to enable all of the Virtualization features.
+
+For specific information on entering BIOS setup and enabling Intel VT, please contact your hardware manufacturer.
+
+== Tips and Tricks ==
+Below are some recommendations to get the best experience out of the Android emulator using the Intel HAXM driver.
+* Enable the GPU acceleration in the AVD Manager for your image. The Intel HAXM driver executes most CPU instructions natively through Intel Virtualization Technology in the processor and the GPU acceleration offloads the OpenGL calls to the host GPU.
+* Make sure the "ANDROID_SDK_ROOT" environment variable is set either in Control Panel &#x3E; System &#x3E; Advanced System Settings &#x3E; Environment Variables or manually each time a new command prompt is launched. The &#x3C;sdk install location&#x3E; below typically refers to "c:\Users\&#x3C;your username&#x3E;\AppData\Local\Android\sdk"<br>
+** set ANDROID_SDK_ROOT=&#x3C;sdk install location&#x3E;
+* Launch the emulator from the command line to get more verbose output. Use the following command:<br>
+** %ANDROID_SDK_ROOT%\tools\emulator –avd &#x3C;avd_name&#x3E; -verbose –show-kernel&nbsp;
+* Android Emulator will fail to launch if the guest RAM size (specified with the -m option for QEMU or -memory for Android Emulator) exceeds 4095MB.
+* It is recommended to disable Hyper-V on Windows 8, 8.1 and 10 in order for Intel HAXM to function properly.
+* Avast Antivirus may interfere with HAXM and cause Android Emulator or QEMU to run very slowly. A workaround is to uncheck "Use nested virtualization where available" in Avast Settings &#x3E; Troubleshooting.
+* More command line options for booting the emulator can be found at <a href="https://developer.android.com/studio/run/emulator-commandline.html" target="_blank" rel="nofollow">Android developer website.</a>
+&nbsp;
