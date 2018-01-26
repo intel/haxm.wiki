@@ -1,6 +1,7 @@
 == Introduction ==
 This document will guide you through installing the Intel Hardware Accelerated Execution Manager (Intel HAXM), a hardware-assisted virtualization engine (hypervisor) that uses Intel Virtualization Technology (Intel VT) to speed up Android development.
 
+
 == Prerequisites ==
 Intel HAXM requires the Android SDK to be installed (version 17 or higher). For more information, refer to the Android developer website (<a href="https://developer.android.com/studio/index.html" target="_blank" rel="nofollow">https://developer.android.com/studio/index.html</a>).
 
