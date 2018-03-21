@@ -136,6 +136,5 @@ Below are some recommendations to get the best experience out of the Android emu
 * To automatically run this command whenever a new terminal is started, you can add this command to your ~/.bash_profile script.
 * Launch the emulator from the command line to get more verbose output. Use the following command:
 ** ${ANDROID_SDK_ROOT}/tools/emulator -avd &#x3C;avd_name&#x3E; -verbose -show-kernel
-* Android Emulator will fail to launch if the guest RAM size (specified with the -m option for QEMU or -memory for Android Emulator) exceeds 4095MB.
 * More command line options for booting the emulator can be found at&nbsp;<a href="https://developer.android.com/studio/run/emulator-commandline.html" target="_blank" rel="nofollow">Android developer website</a>.
 &nbsp;
