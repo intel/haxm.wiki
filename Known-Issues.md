@@ -6,6 +6,6 @@
   <li>On Windows 8, 8.1 and 10, it is recommended to disable Hyper-V from Windows Features in order for the HAXM driver to properly function.</li>
   <li>On Windows, Avast Antivirus may interfere with HAXM and cause Android Emulator or QEMU to run very slowly. A workaround is to uncheck "Use nested virtualization where available" in Avast Settings &gt; Troubleshooting.</li>
   <li>On macOS, it is possible to downgrade to an older version of HAXM, but it is recommended to use the latest version.
-  <li>On some Windows 10 systems where Intel SGX is enabled, especially laptops equipped with an 8th-generation Intel Core CPU and a Goodix fingerprint sensor, running HAXM-based virtual machines (e.g. Android Emulator) may result in a BSOD (<a href="https://github.com/intel/haxm/issues/68" rel="nofollow">#68</a>).
+  <li>On some Windows 10 systems where Intel SGX is enabled, especially laptops equipped with an 8th-generation Intel Core CPU and a Goodix fingerprint sensor, running HAXM-based virtual machines (e.g. Android Emulator) may result in a BSOD (<a href="https://github.com/intel/haxm/issues/68" rel="nofollow">#68</a>). A workaround is to disable the Goodix fingerprint sensor device in Device Manager.
 </li>
 </ul>
