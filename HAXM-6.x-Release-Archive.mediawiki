@@ -1,1 +1,248 @@
-test
+== HAXM v6.0.0 ==
+
+===== Change Log =====
+
+* Add SMP Guest Support - Able to boot guest with multiple cpus
+
+
+{| class="wikitable"
+!Filename
+!SHA-1
+|-
+|<a href="https://raw.githubusercontent.com/wiki/intel/haxm/HAXM6.x/haxm-windows_v6_0_0.zip" target="_blank" rel="nofollow">haxm-windows_v6_0_0.zip</a>
+|ca009b4dd50fcf4aa31ed90815082401666c310c  
+|-
+|<a href="https://raw.githubusercontent.com/wiki/intel/haxm/HAXM6.x/haxm-macosx_v6_0_0.zip" target="_blank" rel="nofollow">haxm-macosx_v6_0_0.zip</a>
+|682d0f865537588667d2db415a9d9decd26ecc4e    
+|}
+
+
+== HAXM v6.0.1 ==
+
+===== Change Log =====
+
+* Add SMP Guest Support - Able to boot guest with multiple cpus
+* fix /dev/HAX missing issue after upgrade to Mac 10.11
+* fix BSOD issue after resume from S3 in some machines
+
+
+{| class="wikitable"
+!Filename
+!SHA-1
+|-
+|<a href="https://raw.githubusercontent.com/wiki/intel/haxm/HAXM6.x/haxm-windows_v6_0_1.zip" target="_blank" rel="nofollow">haxm-windows_v6_0_1.zip</a>
+|3b7268858cc6ae97f63e90d1d662b746bbfc5145  
+|-
+|<a href="https://raw.githubusercontent.com/wiki/intel/haxm/HAXM6.x/haxm-macosx_v6_0_1.zip" target="_blank" rel="nofollow">haxm-macosx_v6_0_1.zip</a>
+|89c95b2beda89e1a75675528f4184d228188ece2  
+|}
+
+
+== HAXM v6.0.2 ==
+
+===== Change Log =====
+
+* fixed some installer bugs
+* add a release note for downgrade in Mac
+
+
+{| class="wikitable"
+!Filename
+!SHA-1
+|-
+|<a href="https://raw.githubusercontent.com/wiki/intel/haxm/HAXM6.x/haxm-windows_v6_0_2.zip" target="_blank" rel="nofollow">haxm-windows_v6_0_2.zip</a>
+|00d548003f87924664ea211ff3469977724b605d   
+|-
+|<a href="https://raw.githubusercontent.com/wiki/intel/haxm/HAXM6.x/haxm-macosx_v6_0_2.zip" target="_blank" rel="nofollow">haxm-macosx_v6_0_2.zip</a>
+|ade9e5642380d6e080e487eac18ae9c06d809513   
+|}
+
+
+== HAXM v6.0.3 ==
+
+===== Change Log =====
+
+* fixed multi-user issue. different user can share HAXM in same OS
+
+
+{| class="wikitable"
+!Filename
+!SHA-1
+|-
+|<a href="https://raw.githubusercontent.com/wiki/intel/haxm/HAXM6.x/haxm-windows_v6_0_3.zip" target="_blank" rel="nofollow">haxm-windows_v6_0_3.zip</a>
+|daa0c2e0c74e772312dad6908fd64d47e66f25a5 
+|-
+|<a href="https://raw.githubusercontent.com/wiki/intel/haxm/HAXM6.x/haxm-macosx_v6_0_3.zip" target="_blank" rel="nofollow">haxm-macosx_v6_0_3.zip</a>
+|3128fdfe9a25d9918f93ee42f1a60574be702212  
+|}
+
+== HAXM v6.0.4 ==
+
+===== Change Log =====
+
+* Updated driver digital signature for compatibility with Windows 10 Anniversary Update.
+* Fixed silent_install.bat logging.
+* Removed support for Windows* Vista.
+
+
+{| class="wikitable"
+!Filename
+!SHA-1
+|-
+|<a href="https://raw.githubusercontent.com/wiki/intel/haxm/HAXM6.x/haxm-windows_v6_0_4.zip" target="_blank" rel="nofollow">haxm-windows_v6_0_4.zip</a>
+|5c7027cea073df7716a7314e196872a93b215472  
+|}
+
+
+== HAXM v6.0.5 ==
+
+===== Change Log =====
+
+* Fixed compatibility with 7th-generation Intel(R) Core (a.k.a. Kaby Lake) processors.
+
+
+{| class="wikitable"
+!Filename
+!SHA-1
+|-
+|<a href="https://raw.githubusercontent.com/wiki/intel/haxm/HAXM6.x/haxm-windows_v6_0_5.zip" target="_blank" rel="nofollow">haxm-windows_v6_0_5.zip</a>
+|77df087e699411e290294da22bd1058b7f341104  
+|-
+|<a href="https://raw.githubusercontent.com/wiki/intel/haxm/HAXM6.x/haxm-macosx_v6_0_5.zip" target="_blank" rel="nofollow">haxm-macosx_v6_0_5.zip</a>
+|b2cb3bc37297362a99faf0fbb7714891233e9946  
+|}
+
+
+== HAXM v6.0.6 ==
+
+===== Change Log =====
+
+* Fixed a bug where QEMU crashes when booting with certain iPXE firmware.
+* Fixed a security vulnerability.
+
+
+{| class="wikitable"
+!Filename
+!SHA-1
+|-
+|<a href="https://raw.githubusercontent.com/wiki/intel/haxm/HAXM6.x/haxm-windows_v6_0_6.zip" target="_blank" rel="nofollow">haxm-windows_v6_0_6.zip</a>
+|d5096efd5f7cd71a65cf319344258da3d72c5b21  
+|-
+|<a href="https://raw.githubusercontent.com/wiki/intel/haxm/HAXM6.x/haxm-macosx_v6_0_6.zip" target="_blank" rel="nofollow">haxm-macosx_v6_0_6.zip</a>
+|005681df1c7668f00af1bf5b5a575618bdd5199c  
+|}
+
+
+== HAXM v6.1.0 ==
+
+===== Change Log =====
+
+* Updated HAXM API version to 4. API v4 supports removing an existing memory mapping and will be used (and required) by a future release of QEMU.
+* Fixed VGA emulation (requires a future release of QEMU that supports HAXM API v4).
+* Fixed other issues that had prevented certain QEMU disk images (Debian, CentOS, etc.) from booting.
+
+
+{| class="wikitable"
+!Filename
+!SHA-1
+|-
+|<a href="https://raw.githubusercontent.com/wiki/intel/haxm/HAXM6.x/haxm-windows_v6_1_0.zip" target="_blank" rel="nofollow">haxm-windows_v6_1_0.zip</a>
+|cb37e3e53d94164063eda2339c21fecfee093cb0  
+|-
+|<a href="https://raw.githubusercontent.com/wiki/intel/haxm/HAXM6.x/haxm-macosx_v6_1_0.zip
+" target="_blank" rel="nofollow">haxm-macosx_v6_1_0.zip</a>
+|4fb00060ff742365f5b5c3751071ef340ec6924a  
+|}
+
+
+== HAXM v6.1.1 ==
+
+===== Change Log =====
+
+* Enabled Performance Monitoring Units (PMU) emulation. (b.android.com/223377)
+* Fixed coexistence with VirtualBox and Docker on macOS. (b.android.com/197915)
+* Revised the installation error message displayed when the installer fails to detect Intel VT-x on Windows, which is usually caused by Hyper-V being enabled.
+* Enabled support for accelerating Android Emulator in a Hyper-V based Windows VM (requires the latest version of Hyper-V with nested virtualization enabled).
+
+
+{| class="wikitable"
+!Filename
+!SHA-1
+|-
+|<a href="https://raw.githubusercontent.com/wiki/intel/haxm/HAXM6.x/haxm-windows_v6_1_1.zip" target="_blank" rel="nofollow">haxm-windows_v6_1_1.zip</a>
+|002fd825178965f43c9eba8d557c9e364ec668df  
+|-
+|<a href="https://raw.githubusercontent.com/wiki/intel/haxm/HAXM6.x/haxm-macosx_v6_1_1.zip
+" target="_blank" rel="nofollow">haxm-macosx_v6_1_1.zip</a>
+|8e2d79760be88bb551323f8a685f3d841a560cdb  
+|}
+
+
+== HAXM v6.1.2 ==
+
+===== Change Log =====
+
+* Re-enabled support for 32-bit Windows hosts.
+* Fixed an issue with Hyper-V nested virtualization support, which had prevented Android Emulator from booting.
+* Enabled support for allocating up to 4095MB of RAM per guest (requires QEMU 2.9.0-rc1 or newer).
+* Fixed an issue where "java -version" would show a fatal error in Linux guests with OpenJDK.
+
+
+{| class="wikitable"
+!Filename
+!SHA-1
+|-
+|<a href="https://raw.githubusercontent.com/wiki/intel/haxm/HAXM6.x/haxm-windows_v6_1_2.zip" target="_blank" rel="nofollow">haxm-windows_v6_1_2.zip</a>
+|3d6858f030ceee3d19c497f67c61431c827d7013  
+|-
+|<a href="https://raw.githubusercontent.com/wiki/intel/haxm/HAXM6.x/haxm-macosx_v6_1_2.zip" target="_blank" rel="nofollow">haxm-macosx_v6_1_2.zip</a>
+|0e46e7f793e66fe919d0e31c6eddacc69f66260d  
+|}
+
+
+== HAXM v6.2.0 ==
+
+===== Change Log =====
+
+* Rewrote the memory virtualization engine, which
+** Implements an on-demand memory allocation technique.
+** Significantly reduces host RAM usage.
+** Makes guests with a large RAM size boot faster.
+** Obsoletes the memory cap setting.
+* Removed the memory cap configuration step from the installer.
+* Fixed a compatibility issue with macOS High Sierra (10.13) beta.
+
+
+{| class="wikitable"
+!Filename
+!SHA-1
+|-
+|<a href="https://raw.githubusercontent.com/wiki/intel/haxm/HAXM6.x/haxm-windows_v6_2_0.zip" target="_blank" rel="nofollow">haxm-windows_v6_2_0.zip</a>
+|d2820f075964643ab55d06abc294ef5223f35409  
+|-
+|<a href="https://raw.githubusercontent.com/wiki/intel/haxm/HAXM6.x/haxm-macosx_v6_2_0.zip
+" target="_blank" rel="nofollow">haxm-macosx_v6_2_0.zip</a>
+|0273d82698876c07269e3f67f1bf774020082884  
+|}
+
+
+== HAXM v6.2.1 ==
+
+===== Change Log =====
+
+* Fixed an issue where launching an x86_64 guest on macOS would fail occasionally and, in some cases, cause a host kernel panic.
+* Made a couple of performance tweaks.
+
+
+{| class="wikitable"
+!Filename
+!SHA-1
+|-
+|<a href="https://raw.githubusercontent.com/wiki/intel/haxm/HAXM6.x/haxm-windows_v6_2_1.zip" target="_blank" rel="nofollow">haxm-windows_v6_2_1.zip</a>
+|b943fee2ed8e10a5d9ed7d4368650cbf93522908  
+|-
+|<a href="https://raw.githubusercontent.com/wiki/intel/haxm/HAXM6.x/haxm-macosx_v6_2_1.zip
+" target="_blank" rel="nofollow">haxm-macosx_v6_2_1.zip</a>
+|8d787efadcf518e94de080ad5919424b1afc84af  
+|}
+
