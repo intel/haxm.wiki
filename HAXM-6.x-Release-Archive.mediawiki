@@ -22,8 +22,8 @@
 ===== Change Log =====
 
 * Add SMP Guest Support - Able to boot guest with multiple cpus
-* fix /dev/HAX missing issue after upgrade to Mac 10.11
-* fix BSOD issue after resume from S3 in some machines
+* Fix /dev/HAX missing issue after upgrade to Mac 10.11
+* Fix BSOD issue after resume from S3 in some machines
 
 
 {| class="wikitable"
@@ -42,8 +42,8 @@
 
 ===== Change Log =====
 
-* fixed some installer bugs
-* add a release note for downgrade in Mac
+* Fixed some installer bugs
+* Add a release note for downgrade in Mac
 
 
 {| class="wikitable"
@@ -62,7 +62,7 @@
 
 ===== Change Log =====
 
-* fixed multi-user issue. different user can share HAXM in same OS
+* Fixed multi-user issue. different user can share HAXM in same OS
 
 
 {| class="wikitable"
