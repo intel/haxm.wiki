@@ -80,6 +80,8 @@
 
 ===== Change Log =====
 
+Note: This release is for Windows only.
+
 * Updated driver digital signature for compatibility with Windows 10 Anniversary Update.
 * Fixed silent_install.bat logging.
 * Removed support for Windows* Vista.
