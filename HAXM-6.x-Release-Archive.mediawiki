@@ -1,6 +1,6 @@
 == HAXM v6.0.0 ==
 
-===== Change Log =====
+<strong> Change Log </strong>
 
 * Add SMP Guest Support - Able to boot guest with multiple cpus
 
@@ -19,7 +19,7 @@
 
 == HAXM v6.0.1 ==
 
-===== Change Log =====
+<strong> Change Log </strong>
 
 * Add SMP Guest Support - Able to boot guest with multiple cpus
 * Fix /dev/HAX missing issue after upgrade to Mac 10.11
@@ -40,7 +40,7 @@
 
 == HAXM v6.0.2 ==
 
-===== Change Log =====
+<strong> Change Log </strong>
 
 * Fixed some installer bugs
 * Add a release note for downgrade in Mac
@@ -60,7 +60,7 @@
 
 == HAXM v6.0.3 ==
 
-===== Change Log =====
+<strong> Change Log </strong>
 
 * Fixed multi-user issue. different user can share HAXM in same OS
 
@@ -78,7 +78,7 @@
 
 == HAXM v6.0.4 ==
 
-===== Change Log =====
+<strong> Change Log </strong>
 
 Note: This release is for Windows only.
 
@@ -98,7 +98,7 @@ Note: This release is for Windows only.
 
 == HAXM v6.0.5 ==
 
-===== Change Log =====
+<strong> Change Log </strong>
 
 * Fixed compatibility with 7th-generation Intel(R) Core (a.k.a. Kaby Lake) processors.
 
@@ -117,7 +117,7 @@ Note: This release is for Windows only.
 
 == HAXM v6.0.6 ==
 
-===== Change Log =====
+<strong> Change Log </strong>
 
 * Fixed a bug where QEMU crashes when booting with certain iPXE firmware.
 * Fixed a security vulnerability.
@@ -137,7 +137,7 @@ Note: This release is for Windows only.
 
 == HAXM v6.1.0 ==
 
-===== Change Log =====
+<strong> Change Log </strong>
 
 * Updated HAXM API version to 4. API v4 supports removing an existing memory mapping and will be used (and required) by a future release of QEMU.
 * Fixed VGA emulation (requires a future release of QEMU that supports HAXM API v4).
@@ -159,7 +159,7 @@ Note: This release is for Windows only.
 
 == HAXM v6.1.1 ==
 
-===== Change Log =====
+<strong> Change Log </strong>
 
 * Enabled Performance Monitoring Units (PMU) emulation. (b.android.com/223377)
 * Fixed coexistence with VirtualBox and Docker on macOS. (b.android.com/197915)
@@ -182,7 +182,7 @@ Note: This release is for Windows only.
 
 == HAXM v6.1.2 ==
 
-===== Change Log =====
+<strong> Change Log </strong>
 
 * Re-enabled support for 32-bit Windows hosts.
 * Fixed an issue with Hyper-V nested virtualization support, which had prevented Android Emulator from booting.
@@ -204,7 +204,7 @@ Note: This release is for Windows only.
 
 == HAXM v6.2.0 ==
 
-===== Change Log =====
+<strong> Change Log </strong>
 
 * Rewrote the memory virtualization engine, which
 ** Implements an on-demand memory allocation technique.
@@ -230,7 +230,7 @@ Note: This release is for Windows only.
 
 == HAXM v6.2.1 ==
 
-===== Change Log =====
+<strong> Change Log </strong>
 
 * Fixed an issue where launching an x86_64 guest on macOS would fail occasionally and, in some cases, cause a host kernel panic.
 * Made a couple of performance tweaks.
