@@ -9,7 +9,7 @@ Intel HAXM requires the Android SDK to be installed (version 17 or higher). For 
 * Intel processor with support for Intel VT-x, Intel EM64T (Intel 64), and Execute Disable (XD) Bit functionality
 * At least 4 GB of available RAM, 8 GB recommended
 <strong>Supported Operating Systems:</strong>
-* Mac OS X 10.10 (Yosemite) or higher, up to macOS 10.12 (Sierra), and macOS 10.13 (High Sierra, which need setup as steps in below)
+* Mac OS X 10.10 (Yosemite) or higher. macOS 10.13 (High Sierra), and 10.14 (Mojave) need setup as steps in below
 <strong><em>Important:</em></strong>
 
 <strong>Before installing latest HAXM, the previous versions from 1.1.4 and below must be uninstalled using:</strong><br>
@@ -122,7 +122,7 @@ This error message can be triggered by the following conditions:
 <em>Note: Apple computers have Intel VT-x permanently enabled if supported by the processor.</em><br>
 	If you receive an error message indicating that Intel VT is not enabled, your computer does not meet the minimum system requirements to use Intel HAXM. To determine the capabilities of your Intel processor, visit<a href="http://ark.intel.com/" target="_blank"> http://ark.intel.com/</a>.
 
-<strong>Allowing HAXM to run on macOS High Sierra (10.13)</strong>
+<strong>Allowing HAXM to run on macOS High Sierra (10.13) and Mojave (10.14)</strong>
 * When you install HAXM for the first time on macOS High Sierra, you will get a warning as shown in the screenshot below.<img alt="" src="https://raw.githubusercontent.com/wiki/intel/haxm/InstallationInstructionsMac_files/SecurityWarning.png"></img> 
 This is because macOS High Sierra by default blocks all third-party kernel extensions (KEXTs). Note that if you installed HAXM on a previous release of macOS before upgrading your system to High Sierra, you will not get this warning, and HAXM will work properly as before.  
 If you do see the above warning, please go to System Preferences &#x3E; Security &#x26; Privacy &#x3E; General, and manually unblock HAXM by clicking on Allow for “Intel Corporation Apps” as shown in the screenshot below.  <img alt="" src="https://raw.githubusercontent.com/wiki/intel/haxm/InstallationInstructionsMac_files/SecuritySetting.png">
