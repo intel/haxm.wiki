@@ -1,1 +1,2 @@
-Welcome to the haxm wiki!
+Welcome to the HAXM Wiki!
+
