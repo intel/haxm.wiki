@@ -72,7 +72,6 @@ References:
 1. [Event Tracing for Windows (ETW)](https://docs.microsoft.com/en-us/windows-hardware/drivers/devtest/event-tracing-for-windows--etw-)
 
 ## Add AMD SVM support
-
 HAXM is designed as a cross-platform type-2 hypervisor by abstracting away functions specific to the host kernel. It powers several emulators, most notably Android Studio / QEMU, on Windows, MacOS, NetBSD and Linux hosts. To reach as many developers and researchers as possible, we would like to support non-VMX x86 virtualization extensions, particularly AMD SVM (aka. AMD-V). 
 
 Originally, only Intel VMX support was considered, which is reflected in VCPU management code at `vcpu.c` [[1]](https://github.com/intel/haxm/blob/master/core/vcpu.c). After learning about Intel VMX [[2]](https://software.intel.com/sites/default/files/managed/a4/60/325384-sdm-vol-3abcd.pdf) and AMD SVM [[3]](https://www.amd.com/system/files/TechDocs/24593.pdf), your first goal will be (1) designing an interface that both backends should implement, e.g. [[4]](https://github.com/torvalds/linux/blob/42b00f122cfbfed79fc29b0b3610f3abbb1e3864/arch/x86/include/asm/kvm_host.h#L992-L1197), and (2) making `vcpu.c` extension-agnostic by consuming said interface. The Intel VMX backend could be easily implemented from the existing VMX-specific code in `vcpu.c` and `cpu.c`. The second goal, and the main challenge of this project, will be implementing the AMD SVM backend. In addition to your mentor's full support, you might also seek inspiration from other AMD SVM hypervisors [[5]](https://github.com/tandasat/SimpleSvm), insofar as licenses allow that. In summary, in this project you will:
@@ -95,3 +94,20 @@ References:
 3. [Documentation for AMD SVM: AMD64 APM Vol. 2, Chapter 15](https://www.amd.com/system/files/TechDocs/24593.pdf)
 4. [Interface for x86 virtualization shared by VMX/SVM in KVM](https://github.com/torvalds/linux/blob/42b00f122cfbfed79fc29b0b3610f3abbb1e3864/arch/x86/include/asm/kvm_host.h#L992-L1197)
 5. [SimpleSvm: Minimalistic educational AMD-V hypervisor for Windows](https://github.com/tandasat/SimpleSvm)
+
+## Develop mini-guest based hypervisor unit tests
+There are already a small number of unit tests written for HAXM (under `tests/`). They are based on the renowned Google Test framework, and have been very helpful so far in testing code that does not use any privileged instructions (i.e. code that can be made to run in user mode, such as the x86 instruction emulator). However, since these tests do not even load the HAXM driver or launch any guest, they cannot cover the majority of the HAXM code, which only works in kernel mode.
+
+Your goal is to develop a different kind of unit tests for HAXM, which are complementary to the existing ones. Conceptually, they are similar to kvm-unit-tests: each test contains a minimal guest operating system (which can be written in pure assembly), and runs it by calling the HAXM API directly, in order to verify a specific hypervisor behavior (e.g. whether a particular kind of VM exit is handled correctly). Unlike full-blown integration tests, which involve running a sophisticated guest in QEMU, these lightweight tests will allow us to catch bugs early and fix them quickly.
+
+You can choose to adapt kvm-unit-tests for HAXM, in which case we may have to create a separate repository for the new code due to the license difference between the two projects. Or you can write the new unit tests from scratch and put them alongside the existing ones, ideally integrating them with Google Test. Either way, the new hypervisor tests should share a common framework which facilitates adding more tests. In addition, you can develop them on any host OS that HAXM can run on, but they must be easily portable to Windows.
+
+* Skills required: Proficiency in C/C++ and x86 assembly, experience with OS kernel development.
+* Skills preferred: Experience with hypervisor development, experience with a unit test framework.
+* Possible mentors: We will find you a mentor.
+* Difficulty level: Hard.
+
+References:
+1. [Current HAXM unit tests](https://github.com/intel/haxm/tree/master/tests)
+2. [Google Test](https://github.com/google/googletest)
+3. [kvm-unit-tests](https://www.linux-kvm.org/page/KVM-unit-tests)
