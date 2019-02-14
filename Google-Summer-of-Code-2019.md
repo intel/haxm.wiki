@@ -1,4 +1,4 @@
-We are trying to get HAXM admitted to [Google Summer of Code](https://summerofcode.withgoogle.com/) as a mentoring organization for the first time. The idea was first proposed by our community, and since then we have received a lot of support. We are finalizing our GSoC 2019 application, but we still welcome more input from the community, especially from prospective mentors and students. If you would like to help, please join the discussion at [#153](https://github.com/intel/haxm/issues/153).
+We are trying to get HAXM admitted to [Google Summer of Code](https://summerofcode.withgoogle.com/) as a mentoring organization for the first time. The idea was first proposed by our community, and since then we have received a lot of support. We have submitted our GSoC 2019 application, and will be notified of the result by the end of February. Meanwhile, if you are interested in participating as either a student or a mentor, do let us know! Please join the discussion at [#153](https://github.com/intel/haxm/issues/153).
 
 ---
 
