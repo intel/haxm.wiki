@@ -12,7 +12,7 @@ Intel HAXM requires the Android SDK to be installed (version 17 or higher). For 
 <strong>Supported Operating Systems:</strong>
 * Microsoft Windows 10 64-bit
 * Microsoft Windows 8 and 8.1 64-bit
-* Microsoft Windows 7 64-bit(partly supported, because Microsoft removed SHA-1 Certificate)
+* Microsoft Windows 7 64-bit(partly supported, because Microsoft removed SHA-1 Certificate, see <a href="https://github.com/intel/haxm/wiki/Known-Issues">Known Issues</a> )
 <em><strong>Important</strong></em>:&nbsp;<em>Intel HAXM cannot be used on systems without an Intel processor, or with an Intel processor that lacks the hardware features described in the "Hardware Requirements" section above.</em>
 <em>To determine the capabilities of your Intel processor, visit</em>&nbsp;<a href="http://ark.intel.com/" target="_blank"><em>http://ark.intel.com</em></a>.
 
