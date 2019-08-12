@@ -13,7 +13,6 @@ Intel HAXM requires the Android SDK to be installed (version 17 or higher). For 
 * Microsoft Windows 10 64-bit
 * Microsoft Windows 8 and 8.1 64-bit
 * Microsoft Windows 7 64-bit*
-<em>For Windows 7 Service Pack 1, Microsoft security update <a href="https://www.microsoft.com/en-us/download/details.aspx?id=46148">KB3033929</a> is required when upgrading HAXM to the latest version (see <a href="https://github.com/intel/haxm/wiki/Known-Issues">Known Issues</a> for details). Otherwise, keep using HAXM v7.3.2 instead. </em>
 
 <em><strong>Important</strong></em>:&nbsp;<em>Intel HAXM cannot be used on systems without an Intel processor, or with an Intel processor that lacks the hardware features described in the "Hardware Requirements" section above.</em>
 
@@ -22,6 +21,7 @@ Intel HAXM requires the Android SDK to be installed (version 17 or higher). For 
 <em>Additionally, Intel HAXM can be used only with Android x86 and x86_64 emulator images provided by Intel.</em>
 <em>Intel HAXM cannot be used with ARM Android emulator images or non-Intel x86 or x86_64 Android emulator images.</em>
 
+[*] For Windows 7 Service Pack 1, Microsoft security update <a href="https://www.microsoft.com/en-us/download/details.aspx?id=46148">KB3033929</a> is required when upgrading HAXM to the latest version (see <a href="https://github.com/intel/haxm/wiki/Known-Issues">Known Issues</a> for details). Otherwise, keep using HAXM v7.3.2 instead. 
 == Downloading Intel HAXM ==
 <strong>Overview</strong><br>
 	Intel HAXM can be installed either through the Android SDK Manager (recommended), or manually, by downloading the installer from Intel’s website.
