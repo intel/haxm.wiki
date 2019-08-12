@@ -9,10 +9,10 @@ Intel HAXM requires the Android SDK to be installed (version 17 or higher). For 
 * Intel processor with support for Intel VT-x, Intel EM64T (Intel 64), and Execute Disable (XD) Bit functionality
 * At least 4 GB of available RAM, 8 GB recommended
 <strong>Supported Operating Systems:</strong>
-* Mac OS X 10.12 (Sierra) or higher. macOS 10.13 (High Sierra) or higher need set up. A <a href="https://github.com/intel/haxm/wiki/Known-Issues">known issue</a> was found in macOS 10.15 (Catalina).
+* Mac OS X 10.12 (Sierra) or higher. macOS 10.13 (High Sierra) or higher needs below steps to set up. A <a href="https://github.com/intel/haxm/wiki/Known-Issues">known issue</a> was found in macOS 10.15 (Catalina).
 
 <strong>Before installing latest HAXM, the previous versions from 1.1.4 and below can be uninstalled using:</strong><br>
-<code>sudo /Library/Extensions/intelhaxm.kext/Contents/Resources/uninstall.sh</code>
+<pre class="code-simple">sudo /Library/Extensions/intelhaxm.kext/Contents/Resources/uninstall.sh</pre>
 
 <em>Intel HAXM cannot be used on systems without an Intel processor, or with an Intel processor that lacks the hardware features described in the "Hardware Requirements" section above. To determine the capabilities of your Intel processor, visit</em>&nbsp;<a href="http://ark.intel.com/" target="_blank"><em>http://ark.intel.com/</em></a>
 
