@@ -142,7 +142,7 @@ Below are some recommendations to get the best experience out of the Android emu
 ** set ANDROID_SDK_ROOT=&#x3C;sdk install location&#x3E;
 * Launch the emulator from the command line to get more verbose output. Use the following command:<br>
 ** %ANDROID_SDK_ROOT%\tools\emulator –avd &#x3C;avd_name&#x3E; -verbose –show-kernel&nbsp;
-* It is recommended to disable Hyper-V on Windows 8, 8.1 and 10. As Sandbox and Windows Subsystem for Linux 2 (WSL2) conflict with HAXM, please disable them on Windows 10 build 1903 or higher version.
+* It is recommended to disable Hyper-V on Windows 8, 8.1 and 10. As Sandbox,Windows Hypervisor Platform(WHPX) and Windows Subsystem for Linux 2 (WSL2) conflict with HAXM, please disable them on Windows 10 build 1903 or higher version.
 * Avast Antivirus may interfere with HAXM and cause Android Emulator or QEMU to run very slowly. A workaround is to uncheck "Use nested virtualization where available" in Avast Settings &#x3E; Troubleshooting.
 * More command line options for booting the emulator can be found at <a href="https://developer.android.com/studio/run/emulator-commandline.html" target="_blank" rel="nofollow">Android developer website.</a>
 &nbsp;
