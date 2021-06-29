@@ -62,6 +62,16 @@ Start:
 
 <code>sc start intelhaxm</code>
 
+== Installing HAXM silently on Windows ==
+# Download the installer package from https://github.com/intel/haxm/releases and extract it locally.
+# Enter the extracted folder and run below command in an <em>elevated</em> <strong>Command Prompt</strong> or <strong>Windows PowerShell</strong>.
+<code>> silent_install.bat</code><br><br>
+The installer will check the system environment first. If the installation is successful, it will output as below.<br><br>
+<code>Intel HAXM installed successfully!</code><br><br>
+The installer executable itself also supports to run in silent mode by passing <code>/S</code> on the <strong>Command Prompt</strong> or <strong>Windows PowerShell</strong>, e.g.,<br><br>
+<code>> haxm-7.7.0-setup.exe /S</code><br><br>
+Please note that the parameter <code>/S</code> <strong>must</strong> be in uppercase.
+
 == Installing Intel HAXM on Windows via Android Studio ==
 # Download the Android Studio installer package from <a href="http://developer.android.com/sdk/index.html" target="_blank" rel="nofollow">http://developer.android.com/sdk/index.html</a>
 # Run the Android Studio installer<br><br><img src="https://raw.githubusercontent.com/wiki/intel/haxm/InstallationInstructionsWindows_files/install-haxm-win-image-06-android-studio-install.png"></img>
@@ -89,8 +99,10 @@ Start:
 == Removing Intel HAXM ==
 <strong>Warning: Close all instances of the Android x86 emulator before removing Intel HAXM. Intel HAXM cannot be removed while in use.</strong>
 
-To uninstall Intel HAXM, run the installer again or use the Control Panel.
-
+To uninstall Intel HAXM, use <strong>Uninstall a program</strong> in the <strong>Control Panel</strong> or uninstall in silent mode as below.
+# Launch an <em>elevated</em> <strong>Command Prompt</strong> or <strong>Windows PowerShell</strong>.
+# Enter the extracted folder of installer package, which is previously downloaded from https://github.com/intel/haxm/releases, and run below command.
+<code>> silent_install.bat -u</code><br><br>
 <strong>Important</strong>: Removing Intel HAXM will disable acceleration of all Intel x86 Android emulators. Existing x86 Android Virtual Devices will not boot.
 
 Installing Intel HAXM again will re-enable Android emulator acceleration.
