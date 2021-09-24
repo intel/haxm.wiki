@@ -29,7 +29,7 @@ Intel HAXM requires the Android SDK to be installed (version 17 or higher). For 
 Intel HAXM does not currently check for updates automatically. To get the latest version, download the Intel HAXM package using the Android SDK Manager (recommended) or from <a href="https://software.intel.com/en-us/android" rel="nofollow">the Intel Developer Zone Android developer site</a>.
 
 <strong>Downloading Manually</strong>
-# Go to <a href="https://software.intel.com/en-us/android" rel="nofollow">http://software.intel.com/en-us/android</a>.
+# Go to <a href="https://github.com/intel/haxm/releases" rel="nofollow">https://github.com/intel/haxm/releases</a>.
 # Choose the Intel HAXM installer package for your platform.
 # Extract the installer and follow installation instructions for your platform.
 <strong>Downloading through Android SDK Manager</strong>
