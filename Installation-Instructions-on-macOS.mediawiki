@@ -28,7 +28,7 @@ Intel HAXM can be installed either through the Android SDK Manager (recommended)
 Intel HAXM does not currently check for updates automatically. To get the latest version, download the Intel HAXM package using the Android SDK Manager (recommended) or from the <a href="https://software.intel.com/en-us/android" rel="nofollow">Intel Developer Zone Android developer site</a>.
 
 <strong>Downloading Manually</strong>
-# Go to <a href="https://software.intel.com/en-us/android" rel="nofollow">http://software.intel.com/en-us/android</a>.
+# Go to <a href="https://github.com/intel/haxm/releases" rel="nofollow">https://github.com/intel/haxm/releases</a>.
 # Choose the Intel HAXM installer package for your platform.
 # Extract the installer and follow installation instructions for your platform.
 
@@ -42,7 +42,7 @@ Intel HAXM does not currently check for updates automatically. To get the latest
 
 == Installing standalone Intel HAXM on macOS ==
 <strong>Warning: Intel Hardware Accelerated Execution Manager (Intel HAXM) installation will fail if your system does not meet the system requirements, including support for Intel processor features, such as Intel Virtualization Technology (Intel VT).</strong>
-# Download the installer package from <a href="https://software.intel.com/en-us/android" rel="nofollow">http://software.intel.com/en-us/android</a> or using the SDK Manager.
+# Download the installer package from <a href="https://github.com/intel/haxm/releases" rel="nofollow">https://github.com/intel/haxm/releases</a> or using the SDK Manager.
 # Open the DMG file, then run the installer contained inside.
 # If an older version Intel HAXM is already installed, you will see a notification dialog:<br><br><img alt="" height="440" src="https://raw.githubusercontent.com/wiki/intel/haxm/InstallationInstructionsMac_files/ss-mac-1-a.png" width="711"></img> <br>Click "OK" to dismiss the dialog. Then you can either exit the installer, to keep your current version of Intel HAXM, or continue with installation and upgrade Intel HAXM.
 # You will see a welcome screen:<br><img alt="" height="441" src="https://raw.githubusercontent.com/wiki/intel/haxm/InstallationInstructionsMac_files/ss-mac-2-a.png" width="711"></img>
