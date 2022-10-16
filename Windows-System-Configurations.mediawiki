@@ -58,7 +58,8 @@ Please check the failed items in the log, and refer to the below table to check 
 | '''Sandbox&nbsp;disabled'''
 | Yes
 | HAXM supports installation only when '''Sandbox''' is disabled. Please follow below steps to disable '''Sandbox'''. Run below command in an elevated '''Command Prompt''' (i.e., '''Run as administrator''') and then restart Windows.
- > dism /online /Disable-Feature /FeatureName:"Containers-DisposableClientVM"
+ > dism /online /Disable-Feature
+   /FeatureName:"Containers-DisposableClientVM"
 |-
 | '''OS&nbsp;version'''
 | Windows&nbsp;''<nowiki><</nowiki>version>''
