@@ -1,8 +1,8 @@
 == Introduction ==
 
-This document will introduce you to the system check items and corresponding configuration methods when HAXM fails to install on Windows.
+This document will introduce you to the system check items and corresponding configuration methods when HAXM fails to install or cannot be used on Windows.
 
-If the HAXM installer prompts '''''The system requirements are not met''''' during the installation process, close the message box and check the log in the setup wizard dialog box. If it fails due to the configuration of the hardware and software environment, the following approaches will be available.
+If the HAXM installer prompts '''''The system requirements are not met''''' or '''''The HAXM driver has been installed on this computer. However, it is required to further configure the system to make it usable''''' during the installation process, close the message box and check the report in the finish page of setup wizard. If it fails due to the configuration of the hardware and software environment, the following approaches will be available.
 
 If the silent installation fails, the log file can be found from the path prompted by the command line.
 
