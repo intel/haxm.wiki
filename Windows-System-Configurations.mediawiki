@@ -55,6 +55,11 @@ Please check the failed items in the log, and refer to the below table to check 
 | HAXM supports installation only when '''Hyper-V''' is disabled. Please follow below steps to disable '''Hyper-V'''. Run below command in an elevated '''Command Prompt''' (i.e., '''Run as administrator''') and then restart Windows.
  > bcdedit /set hypervisorlaunchtype off
 |-
+| '''Sandbox&nbsp;disabled'''
+| Yes
+| HAXM supports installation only when '''Sandbox''' is disabled. Please follow below steps to disable '''Sandbox'''. Run below command in an elevated '''Command Prompt''' (i.e., '''Run as administrator''') and then restart Windows.
+ > dism /online /Disable-Feature /FeatureName:"Containers-DisposableClientVM"
+|-
 | '''OS&nbsp;version'''
 | Windows&nbsp;''<nowiki><</nowiki>version>''
 | HAXM only supports installation on Windows 7, 8, 8.1 and 10. Please check the operating system version.
